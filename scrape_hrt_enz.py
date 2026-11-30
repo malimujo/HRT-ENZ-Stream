@@ -28,8 +28,8 @@ def generate_tivimate_movies_m3u(streams):
     m3u += '# TiviMate MOVIES - HRT ENZ VOD (prevodi unaprijed/unazad)\n\n'
     
     for s in streams:
-        # **KLJUČNO**: group-title="Movies" za VOD sekciju + seeking
-        extinf = f'#EXTINF:-1 tvg-type="video" tvg-name="{s["title"]}" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="Movies",{s["title"]}'
+        # **KLJUČNO**: group-title="ENZ" za VOD sekciju + seeking
+        extinf = f'#EXTINF:-1 tvg-type="video" tvg-name="{s["title"]}" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",{s["title"]}'
         m3u += extinf + "\n"
         m3u += s['url'] + "\n\n"
     
@@ -38,7 +38,7 @@ def generate_tivimate_movies_m3u(streams):
         f.write(m3u)
     
     print(f"✅ 🎬 {len(streams)} FILMOVA u hrt_enz.m3u")
-    print("✅ group-title=\"Movies\" - TiviMate VOD + seeking!")
+    print("✅ group-title=\"ENZ\" - TiviMate VOD + seeking!")
 
 if __name__ == "__main__":
     scrape_hrt_enz()
