@@ -1,6 +1,9 @@
 #EXTM3U
 # TiviMate MOVIES - HRT ENZ VOD (prevodi unaprijed/unazad)
 
+#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik u podne 08-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik u podne 08-12-2026
+https://streaming.hrt.hr/webstream/smil:RX4UGGTczTGYSnP3.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 3 07-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 3 07-12-2026
 https://streaming.hrt.hr/webstream/smil:rZNM7KsfFmYnjdrX.smil/playlist.m3u8
 
@@ -42,7 +45,4 @@ https://streaming.hrt.hr/webstream/smil:MUBEA6w7qWdk6cU9.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 2 04-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 2 04-12-2026
 https://streaming.hrt.hr/webstream/smil:pYj9bFdDvzkPtkuV.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Regionalni dnevnik 04-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Regionalni dnevnik 04-12-2026
-https://streaming.hrt.hr/webstream/smil:wjzJDsHhgDDj5tvG.smil/playlist.m3u8
 
