@@ -1,6 +1,15 @@
 #EXTM3U
 # TiviMate MOVIES - HRT ENZ VOD (prevodi unaprijed/unazad)
 
+#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 3 16-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 3 16-12-2026
+https://streaming.hrt.hr/webstream/smil:CRgScuN9Y9Gmrpqu.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-type="video" tvg-name="Otvoreno 16-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Otvoreno 16-12-2026
+https://streaming.hrt.hr/webstream/smil:QPBT9pZ497gVj8u4.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 2 16-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 2 16-12-2026
+https://streaming.hrt.hr/webstream/smil:FNjZ2q6ZFsCZ83Dy.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-type="video" tvg-name="Regionalni dnevnik 16-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Regionalni dnevnik 16-12-2026
 https://streaming.hrt.hr/webstream/smil:4ZchhRudWsJ4QbAC.smil/playlist.m3u8
 
@@ -36,13 +45,4 @@ https://streaming.hrt.hr/webstream/smil:r2kNXuuw7xWwxgxp.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-type="video" tvg-name="Dnevnik u podne 14-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik u podne 14-12-2026
 https://streaming.hrt.hr/webstream/smil:Bkdd4kZwHwaCPM3d.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 3 13-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 3 13-12-2026
-https://streaming.hrt.hr/webstream/smil:eCT4r3ZHMNKxwg6f.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 2 13-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 2 13-12-2026
-https://streaming.hrt.hr/webstream/smil:rajHK9Qubsrh57QY.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Nedjeljom u 2 13-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Nedjeljom u 2 13-12-2026
-https://streaming.hrt.hr/webstream/smil:yaEd9B9SXJccH9qr.smil/playlist.m3u8
 
