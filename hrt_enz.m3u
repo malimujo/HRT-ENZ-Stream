@@ -34,15 +34,3 @@ https://streaming.hrt.hr/webstream/smil:dP3RBWhBtMqpU78F.smil/playlist.m3u8
 #EXTINF:-1 tvg-type="video" tvg-name="Dnevnik u podne 15-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik u podne 15-12-2026
 https://streaming.hrt.hr/webstream/smil:tVQk4PZYB4NCJtV8.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 3 14-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 3 14-12-2026
-https://streaming.hrt.hr/webstream/smil:eS47KACdMRquWxcp.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Otvoreno 14-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Otvoreno 14-12-2026
-https://streaming.hrt.hr/webstream/smil:Qr6HUjGUgPx8aJt3.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Dnevnik 2 14-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Dnevnik 2 14-12-2026
-https://streaming.hrt.hr/webstream/smil:w6saj9nJFKsN4pRw.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-type="video" tvg-name="Regionalni dnevnik 14-12-2026" tvg-logo="https://www.hrt.hr/favicon.ico" group-title="ENZ",Regionalni dnevnik 14-12-2026
-https://streaming.hrt.hr/webstream/smil:r2kNXuuw7xWwxgxp.smil/playlist.m3u8
-
